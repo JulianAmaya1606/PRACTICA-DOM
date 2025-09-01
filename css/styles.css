@@ -20,6 +20,9 @@ h2{
     background-color: #d1e7dd;
     border-color: #0f5132;
 }
+.caja.active{
+    border-radius: 100px;
+}
 .boton{
     display: inline-block;
     padding: 10px 15px;
